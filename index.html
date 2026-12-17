@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RealWeather</title>
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <section class="panel">
+    <header><img src="favicon.svg" alt=""><span>RealWeather</span><button type="button" id="clear" aria-label="Clear">×</button></header>
+    <form id="form">
+      <h1>RealWeather</h1>
+      <input id="city" placeholder="Enter City Name" aria-label="City name" required>
+      <div class="themes">
+        <label><input type="radio" name="theme" value="classic" checked>Classic</label>
+        <label><input type="radio" name="theme" value="light">Light</label>
+        <label><input type="radio" name="theme" value="dark">Dark</label>
+      </div>
+      <button id="find">FIND</button>
+      <p id="msg" role="status"></p>
+    </form>
+  </section>
+  <article id="card" class="card classic" hidden>
+    <i class="sun"></i>
+    <div class="temp"><b id="temp"></b><span>°<br>C</span></div>
+    <div class="info">
+      <strong id="date"></strong>
+      <p>📍 <span id="place"></span></p>
+      <p class="sky"><span id="icon"></span> <span id="sky"></span></p>
+    </div>
+  </article>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
